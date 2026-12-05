@@ -1,0 +1,20 @@
+{
+  "name": "toolbox_core",
+  "package": "toolbox-core",
+  "version": "1.0.0",
+  "title": "مكتبة toolbox_core — مكتبة toolbox_core للغة APL للغة APL",
+  "description": "مكتبة toolbox_core للغة APL. كلمات عربية للغة APL تلف حزمة toolbox_core.",
+  "entry": "toolbox_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "toolbox-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "toolbox_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-toolbox_core"
+}
